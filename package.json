@@ -80,7 +80,7 @@
   ],
   "scripts": {
     "dev": "node scripts/run-node.mjs",
-    "postinstall": "node scripts/postinstall.js",
+    "postinstall": "node scripts/postinstall.js && pnpm -C skills/x-api/scripts install --ignore-scripts",
     "prepack": "pnpm build && pnpm ui:build",
     "docs:list": "node scripts/docs-list.js",
     "docs:bin": "node scripts/build-docs-list.mjs",
